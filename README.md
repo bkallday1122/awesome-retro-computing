@@ -32,6 +32,14 @@ FreeDOS is a complete, free, DOS-compatible operating system that you can use to
 * [DOS Haven](http://www.doshaven.eu/) — _"21st Century DOS Games — Modern DOS games, new games for DOS, DOS homebrew, newest DOS games"_
 
 
+## Nintendo 64
+### Homebrew Games
+* [Legend of Elya](https://github.com/Scottcjn/legend-of-elya-n64) — World's first LLM on Nintendo 64. 819K-parameter nano-GPT transformer running live inference on the MIPS R4300i at 60 tok/s. Zelda-style dungeon crawler with AI NPCs. Built with libdragon SDK.
+
+### Development
+* [awesome-n64-development](https://github.com/command-tab/awesome-n64-development) — A curated list of Nintendo 64 development resources including toolchains, documentation, emulators, and example code
+* [libdragon](https://github.com/DragonMinded/libdragon) — Open source SDK for Nintendo 64 homebrew development
+
 ---
 
 ### Part of the Elyan Labs Ecosystem
